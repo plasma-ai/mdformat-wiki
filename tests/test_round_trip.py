@@ -416,7 +416,7 @@ def test_link_row_wraps_at_numeric_width() -> None:
     non-numeric modes stay byte-verbatim.
     """
     source = (
-        '[[conventions/docs/markdown/structure|structure]]: Canonical'
+        '[[topics/writing/markdown/page-layout|structure]]: Canonical'
         ' markdown shapes: 80-column wrap, ATX headings, dash bullets,\n'
         'numbered lists, tagged fences.\n'
     )
@@ -567,10 +567,10 @@ def test_non_wikilink_brackets_use_healthy_escape(source: str, expected: str) ->
     argvalues=[
         (
             'Prose that runs long enough to push the following'
-            ' [[conventions/python/modules|python module shape]] link'
+            ' [[topics/python/module-shape|python module shape]] link'
             ' across the boundary.\n',
             'Prose that runs long enough to push the following\n'
-            '[[conventions/python/modules|python module shape]] link'
+            '[[topics/python/module-shape|python module shape]] link'
             ' across the\nboundary.\n',
         ),
         (
